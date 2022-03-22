@@ -1,0 +1,1 @@
+Wiki Of QJ-MapProjectileMZ.
